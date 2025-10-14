@@ -235,11 +235,19 @@
             </label>
           </div>
           <div class="form-actions">
-            <a href="https://www.instagram.com/direct/t/iam_officially_aron" 
-   target="_blank" 
-   class="btn btn-primary">
-   Send Message
-            </a>
+            <button type="button" class="btn btn-primary" id="instaMessage">Send Message</button>
+
+<script>
+document.getElementById("instaMessage").addEventListener("click", function() {
+  // Try to open the Instagram app DM directly
+  window.location.href = "instagram://user?username=iam_officially_aron";
+
+  // Fallback: open Instagram profile in browser if app isn't available
+  setTimeout(function() {
+    window.open("https://www.instagram.com/iam_officially_aron", "_blank");
+  }, 1000);
+});
+</script>
             <a class="btn btn-outline" href="mailto:ar.original.crafts@gmail.com?subject=Hello%20AR%20Crafts">Email Instead</a>
           </div>
         </form>
