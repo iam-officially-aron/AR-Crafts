@@ -215,27 +215,33 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section contact">
-      <div class="container narrow">
-        <h2 class="heading-lg">Contact</h2>
-        <p class="section-intro">Let's collaborate or talk ideas. Reach out anytime.</p>
-        <form class="form" id="contact-form" novalidate>
-          <div class="form-grid">
-            <label>
-              <span>Name</span>
-              <input type="text" name="name" autocomplete="name" required />
-            </label>
-            <label>
-              <span>Email</span>
-              <input type="email" name="email" autocomplete="email" required />
-            </label>
-            <label class="full">
-              <span>Message</span>
-              <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
-            </label>
-          </div>
-          <div class="form-actions">
-            <button type="button" class="btn btn-primary" id="http://www.instagram.com/iam_officially_aron">Send Message</button>
+  <section id="contact" class="section contact">
+  <div class="container narrow">
+    <h2 class="heading-lg">Contact</h2>
+    <p class="section-intro">Let's collaborate or talk ideas. Reach out anytime.</p>
+
+    <form class="form" id="contact-form" novalidate>
+      <div class="form-grid">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" autocomplete="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label class="full">
+          <span>Message</span>
+          <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-primary" id="instaMessage">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
 
 <script>
 document.getElementById("instaMessage").addEventListener("click", function() {
