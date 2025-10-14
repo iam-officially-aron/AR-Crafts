@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aron K Saju — Crafting Ideas Into Reality</title>
+  <meta name="description" content="Aron K Saju — Creative professional in crafts, design, product innovation. India Book of Records achiever and founder of Tailorize concept." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="logo" href="#top" aria-label="Aron K Saju home">AKS</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation">
+        <span class="nav-toggle-bar"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <ul id="primary-menu" class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#creations">My Creations</a></li>
+        <li><a href="#custom">Custom Orders</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home / Hero -->
+    <section id="home" class="section hero">
+      <div class="container grid-2">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="heading-xl">Aron K Saju</h1>
+          <p class="tagline heading-md">Crafting Ideas Into Reality</p>
+          <p class="intro">A 21-year-old creative professional with a passion for craft modeling, design, and product innovation. India Book of Records awardee for cardboard crafts and founder of the Tailorize concept.</p>
+          <div class="hero-cta">
+            <a href="#creations" class="btn btn-primary">Explore Creations</a>
+            <a href="#custom" class="btn btn-outline">Order Custom</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/hero.svg" alt="Portrait of Aron K Saju" class="hero-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container narrow">
+        <h2 class="heading-lg">About Me</h2>
+        <p>
+          I'm Aron, with a B.Com in Finance and currently pursuing an MBA and ACCA. My journey blends creativity and commerce — I craft, design, and build product concepts that bring ideas to life. My recognition in the India Book of Records for cardboard crafts reflects my dedication to ingenuity and detail. I also founded the Tailorize concept, focused on personalized and practical product experiences.
+        </p>
+        <ul class="about-list">
+          <li><strong>Education:</strong> B.Com (Finance); pursuing MBA & ACCA</li>
+          <li><strong>Interests:</strong> crafts, design, innovation, creativity, auto enthusiasm</li>
+          <li><strong>Achievements:</strong> India Book of Records (cardboard crafts); founder of Tailorize concept</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- My Creations -->
+    <section id="creations" class="section creations">
+      <div class="container">
+        <h2 class="heading-lg">My Creations</h2>
+        <p class="section-intro">Cardboard models, creative builds, and artistic designs.</p>
+        <div class="gallery" role="list" aria-label="Gallery of craftworks">
+          <!-- Gallery items -->
+          <article class="card" role="listitem">
+            <figure>
+              <img src="assets/images/gallery/cardboard-model-1.svg" alt="Detailed cardboard model of a vehicle" />
+              <figcaption>Cardboard Vehicle Model</figcaption>
+            </figure>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="#contact" aria-label="Buy Cardboard Vehicle Model">Buy Now</a>
+              <a class="btn btn-outline" href="#custom" aria-label="Order custom similar to Cardboard Vehicle Model">Order Custom</a>
+            </div>
+          </article>
+
+          <article class="card" role="listitem">
+            <figure>
+              <img src="assets/images/gallery/cardboard-model-2.svg" alt="Artistic cardboard sculpture" />
+              <figcaption>Artistic Cardboard Sculpture</figcaption>
+            </figure>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="#contact" aria-label="Buy Artistic Cardboard Sculpture">Buy Now</a>
+              <a class="btn btn-outline" href="#custom" aria-label="Order custom similar to Artistic Cardboard Sculpture">Order Custom</a>
+            </div>
+          </article>
+
+          <article class="card" role="listitem">
+            <figure>
+              <img src="assets/images/gallery/design-concept-1.svg" alt="Design concept sketch and prototype" />
+              <figcaption>Design Concept Prototype</figcaption>
+            </figure>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="#contact" aria-label="Buy Design Concept Prototype">Buy Now</a>
+              <a class="btn btn-outline" href="#custom" aria-label="Order custom similar to Design Concept Prototype">Order Custom</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Orders -->
+    <section id="custom" class="section custom">
+      <div class="container narrow">
+        <h2 class="heading-lg">Custom Orders</h2>
+        <p class="section-intro">Have a vision? Let's craft it together. Share your idea and I'll tailor a creation just for you.</p>
+        <form class="form" id="custom-order-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="full">
+              <span>What would you like to create?</span>
+              <textarea name="message" rows="5" placeholder="Describe your custom craft or product" required></textarea>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Request Quote</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Skills & Expertise -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="heading-lg">Skills & Expertise</h2>
+        <ul class="skills-list">
+          <li>Creative Designing</li>
+          <li>Craft Modeling</li>
+          <li>Product Concept Development</li>
+          <li>Business Innovation</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container narrow">
+        <h2 class="heading-lg">Contact</h2>
+        <p class="section-intro">Let's collaborate or talk ideas. Reach out anytime.</p>
+        <form class="form" id="contact-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="full">
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <a class="btn btn-outline" href="mailto:aron@example.com?subject=Hello%20Aron" rel="noopener">Email Instead</a>
+          </div>
+        </form>
+
+        <div class="socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Aron K Saju | Crafted with Passion</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
