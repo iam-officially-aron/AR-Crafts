@@ -215,45 +215,30 @@
     </section>
 
     <!-- Contact -->
-  <section id="contact" class="section contact">
-  <div class="container narrow">
-    <h2 class="heading-lg">Contact</h2>
-    <p class="section-intro">Let's collaborate or talk ideas. Reach out anytime.</p>
-
-    <form class="form" id="contact-form" novalidate>
-      <div class="form-grid">
-        <label>
-          <span>Name</span>
-          <input type="text" name="name" autocomplete="name" required />
-        </label>
-        <label>
-          <span>Email</span>
-          <input type="email" name="email" autocomplete="email" required />
-        </label>
-        <label class="full">
-          <span>Message</span>
-          <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
-        </label>
-      </div>
-
-      <div class="form-actions">
-        <button type="button" class="btn btn-primary" id="instaMessage">Send Message</button>
-      </div>
-    </form>
-  </div>
-</section>
-
-<script>
+  <script>
 document.getElementById("instaMessage").addEventListener("click", function() {
-  // Try to open the Instagram app DM directly
-  window.location.href = "instagram://user?username=iam_officially_aron";
+  // Get entered details
+  var name = document.querySelector('input[name="name"]').value;
+  var email = document.querySelector('input[name="email"]').value;
+  var message = document.querySelector('textarea[name="message"]').value;
 
-  // Fallback: open Instagram profile in browser if app isn't available
-  setTimeout(function() {
+  // Compose a message for copying
+  var fullMessage = "Name: " + name + "\nEmail: " + email + "\nMessage: " + message;
+
+  // Copy text to clipboard for the user (works on most devices)
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(fullMessage).then(function() {
+      alert("Details copied! You'll be redirected to Instagram. Paste the message in DM.");
+      window.open("https://www.instagram.com/iam_officially_aron", "_blank");
+    });
+  } else {
+    alert("Copy this message:\n\n" + fullMessage +
+          "\n\nYou'll be redirected to Instagram DM. Paste the details there.");
     window.open("https://www.instagram.com/iam_officially_aron", "_blank");
-  }, 1000);
+  }
 });
 </script>
+
             <a class="btn btn-outline" href="mailto:ar.original.crafts@gmail.com?subject=Hello%20AR%20Crafts">Email Instead</a>
           </div>
         </form>
