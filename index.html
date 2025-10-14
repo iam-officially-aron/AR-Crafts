@@ -215,32 +215,46 @@
     </section>
 
     <!-- Contact -->
-  <script>
-document.getElementById("instaMessage").addEventListener("click", function() {
-  // Get entered details
-  var name = document.querySelector('input[name="name"]').value;
-  var email = document.querySelector('input[name="email"]').value;
-  var message = document.querySelector('textarea[name="message"]').value;
+<section id="contact" class="section contact">
+  <div class="container narrow">
+    <h2 class="heading-lg">Contact</h2>
+    <p>Get in touch with us!</p>
+    
+    <!-- Instagram Button -->
+    <a 
+      class="btn btn-outline" 
+      href="https://www.instagram.com/iam_officially_aron/" 
+      target="_blank"
+    >
+      Message on Instagram
+    </a>
 
-  // Compose a message for copying
-  var fullMessage = "Name: " + name + "\nEmail: " + email + "\nMessage: " + message;
+    <!-- Email Button -->
+    <a 
+      class="btn btn-outline" 
+      href="mailto:ar.original.crafts@gmail.com?subject=Hello%20AR%20Crafts"
+    >
+      Email Instead
+    </a>
+  </div>
+</section>
 
-  // Copy text to clipboard for the user (works on most devices)
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(fullMessage).then(function() {
-      alert("Details copied! You'll be redirected to Instagram. Paste the message in DM.");
-      window.open("https://www.instagram.com/iam_officially_aron", "_blank");
-    });
-  } else {
-    alert("Copy this message:\n\n" + fullMessage +
-          "\n\nYou'll be redirected to Instagram DM. Paste the details there.");
-    window.open("https://www.instagram.com/iam_officially_aron", "_blank");
+<!-- Optional CSS -->
+<style>
+  .btn {
+    padding: 10px 20px;
+    margin: 5px;
+    text-decoration: none;
+    border: 2px solid #000;
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
   }
-});
-</script>
- <a class="btn btn-outline" href="mailto:ar.original.crafts@gmail.com?subject=Hello%20AR%20Crafts">Email Instead</a>
-          </div>
-        </form>
+  .btn:hover {
+    background-color: #000;
+    color: #fff;
+  }
+</style>
 
         <div class="socials">
           <a href="https://www.instagram.com/ar__crafts">Instagram</a>
