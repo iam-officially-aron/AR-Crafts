@@ -117,15 +117,52 @@
           </article>
 
           <article class="card" role="listitem">
-            <figure>
-              <img src="assets/images/IMG_20251015_140858 (1).jpg" alt="Cardboard Craft" />
-              <figcaption>Diy Witch House</figcaption>
-            </figure>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="#contact" aria-label="Buy Artistic Cardboard Sculpture">Buy Now</a>
-              <a class="btn btn-outline" href="#custom" aria-label="Order custom similar to Artistic Cardboard Sculpture">Order Custom</a>
-            </div>
-          </article>
+  <figure class="slider">
+    <div class="slides">
+      <img src="assets/images/IMG_20251015_140858 (1).jpg" alt="Cardboard Craft">
+      <img src="assets/images/IMG_20251015_140531.jpg" alt="Cardboard Craft View 2">
+    </div>
+    <figcaption>Diy Witch House</figcaption>
+  </figure>
+
+  <div class="card-actions">
+    <a class="btn btn-primary" href="#contact" aria-label="Buy Artistic Cardboard Sculpture">Buy Now</a>
+    <a class="btn btn-outline" href="#custom" aria-label="Order custom similar to Artistic Cardboard Sculpture">Order Custom</a>
+  </div>
+</article>
+
+<style>
+/* Slider Styles */
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 200%; /* two images */
+}
+
+.slides img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+</style>
+
+<script>
+const sliders = document.querySelectorAll('.slides');
+sliders.forEach(slider => {
+  let index = 0;
+  setInterval(() => {
+    index = (index + 1) % 2; // switch between first and second image
+    slider.style.transform = `translateX(-${index * 100}%)`;
+  }, 3000); // changes every 3 seconds
+});
+</script>
 
           <article class="card" role="listitem">
             <figure>
