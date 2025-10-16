@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditTextPreference
+        android:key="api_key"
+        android:title="AI API Key"
+        android:useSimpleSummaryProvider="true"
+        android:dialogTitle="Enter API Key" />
+
+    <Preference
+        android:key="open_ime_settings"
+        android:title="Open Keyboard Settings"
+        android:summary="Enable and select CleverLike Keyboard" />
+</PreferenceScreen>
